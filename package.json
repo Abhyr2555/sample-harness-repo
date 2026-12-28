@@ -1,0 +1,21 @@
+{
+  "name": "vulnerable-demo-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable Node.js app for harness testing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "lodash": "4.17.20",
+    "express": "4.17.1",
+    "jsonwebtoken": "8.5.1",
+    "axios": "0.21.1",
+    "minimist": "1.2.5",
+    "node-fetch": "2.6.1"
+  },
+  "devDependencies": {
+    "mocha": "9.1.3"
+  }
+}
